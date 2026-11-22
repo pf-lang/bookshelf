@@ -10,7 +10,7 @@ The algorithms we'll be studying have been written in Pipefish, which can be wri
 
 The code is runnable in your browser, because what good is "runnable pseudocode" unless you can actually run it? Here is an example of a Pipefish service with a TUI: you should find that the code is readable, and that expressions such as `greet "world"` and `5!` will do what you expect if you put them into the TUI.
 
-```pf-ide
+```pf-reader
 cmd
 
 greet(name string) :
