@@ -12,6 +12,8 @@
 - An all-purpose lexer
 - Reverse Polish notation
 - A reverse Polish interpreter
+- A Pratt parser
+- A treewalking evaluator
 
 ## ROFL
 
