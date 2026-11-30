@@ -4,7 +4,7 @@
 
 The disadvantage of this is that complicated expressions become harder for humans to read than our traditional notation with infixes and parentheses. It has some advantages, though, and one is that we need neither parentheses nor precedence to express our intent without ambiguity: e.g. the infix expressions `(2 + 3) * 4!` and `2 + (3 * 4!)` in RPN are `2 3 + 4 ! *` and `2 3 4 ! * +` respectively.
 
-We will however have to add an operator. In PEMDAS, we can tell the difference between `-` as a prefix and `-` as an infix. In RPN, we can't, because we have to know the arity of the operator to evaluate it, and so in our lexer we supplied an operator `~` to represent an operator of arity `n` that negates a number.
+We will however have to add an operator. In PEMDAS, we can tell the difference between `-` as a prefix and `-` as an infix. In RPN, we can't, because we have to know the arity of the operator to evaluate it, and so in our lexer we supplied an operator `~` to represent an operator of arity 1 that negates a number.
 
 ## Well-formed expressions
 

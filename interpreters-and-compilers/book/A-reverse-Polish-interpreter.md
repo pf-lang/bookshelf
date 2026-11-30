@@ -14,14 +14,14 @@ So we can evaluate RPN as follows: Look at each token of the code one at a time.
 
 You will notice that this will fail if either:
 
-- At any point in the evalutation, we have an operator with arity `n`, and there are fewer than `n` numbers on the stack.
+- At any point in the evalutation, we have an operator with arity *n*, and there are fewer than *n* numbers on the stack.
 - We have more than one number left on the stack when we get to the end of the tokens.
 
 If you recall our definition of what it means for an RPN expression to be ill-formed, you will see that these two possible errors correspond to the two possible ways an RPN expression can be ill-formed.
 
 ## An implementation in Pipefish
 
-Finally, the code. The lexer you have already seen; `mathfns.pf` just defines factorial and exponential functions to be used by all our calculators.
+Finally, the code. The lexer [you have already seen](An-all-purpose-lexer.md); `mathfns.pf` just defines factorial and exponential functions to be used by all our calculators.
 
 ```pf-ide
 ./calc/

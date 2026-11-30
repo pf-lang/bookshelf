@@ -1,0 +1,8 @@
+def
+
+~~ A parity function with autologging.
+parity(i int) :    \\ 
+	i mod 2 == 0 : \\ 
+		"even"     \\ 
+	else :         \\ 
+		"odd"      \\ 

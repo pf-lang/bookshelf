@@ -1,0 +1,8 @@
+def
+
+~~ A parity function with logging.
+parity(i int) :    \\ Called `parity` on `|i|`.
+	i mod 2 == 0 : \\ Tested if `|i|` is even, got `|i mod 2 == 0|`.
+		"even"     \\ Returned `"even"`.
+	else :         \\ Took the `else` branch.
+		"odd"      \\ Returned `"odd"`.

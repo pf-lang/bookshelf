@@ -1,8 +1,8 @@
 Let's define some terms.
 
-A **lexer** (and/or **tokenizer**) takes code considered just as a string of characters, and converts it into the next higher unit of structure, the `token`, for example turning the string `"(-42 + 99) * 4!"` into the list `["(", "-", "42", "+", "99", ")", "*", "4", "!"]`.
+A **lexer** (also known as a **tokenizer**) takes code considered just as a string of characters, and converts it into the next higher unit of structure, the **token**, for example turning the string `"(-42 + 99) * 4!"` into the list `["(", "-", "42", "+", "99", ")", "*", "4", "!"]`.
 
-Normally instead of the tokens being a list of mere bare strings they have **metadata** to say where in the code they came from: in a mature language, this would include such things as the name of the source code file, the line number, and the position in the line. In our first toy implementations we're not going to do this, but in a real language implementation you should tag *all* your artifacts with metadata showing where they come from: you *will* need it.
+Normally instead of the tokens being just a list of bare strings they have **metadata** to say where in the code they came from: in a mature language, this would include such things as the name of the source code file, the line number, and the position in the line. In our first toy implementations we're not going to do this, but in any real language implementation you should tag *all* your artifacts with metadata showing where they come from: you *will* need it.
 
 A **parser** takes this string of tokens and turns it into a data structure that more closely represents the syntactic structure of the code. The most usual form, and the one we will use here, is to turn the expression into an **abstract syntax tree**, or **AST**, which assigns the tokens to nodes of a tree such that the branches of a node are the arguments of an operation. For example, from the tokens `["(", "-", "42", "+", "99", ")", "*", "4", "!"]`, the AST would be:
 

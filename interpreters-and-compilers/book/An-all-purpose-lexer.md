@@ -15,7 +15,6 @@ For now, note that the single-character type in Pipefish is called `rune`, as in
 ```pf-ide
 ./calc/
     lexer.pf
-    README.md
 ```
 
 There are three particularly Pipefish-y things about this, in that pretty much all Pipefish code exhibits these features.

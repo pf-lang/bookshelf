@@ -1,0 +1,16 @@
+cmd
+
+~~ A command for greeting people.
+greet(name string) :
+	post "Hello " + name + "!"
+	
+~~ A factorial function.
+def
+
+(i int)! :
+	i < 0 :
+		error "argument of factorial can't be negative"
+	i == 0 :
+		1
+	else :
+		i * (i-1)!
