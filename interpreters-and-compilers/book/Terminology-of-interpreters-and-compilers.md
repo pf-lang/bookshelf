@@ -6,16 +6,22 @@ Normally instead of the tokens being just a list of bare strings they have **met
 
 A **parser** takes this string of tokens and turns it into a data structure that more closely represents the syntactic structure of the code. The most usual form, and the one we will use here, is to turn the expression into an **abstract syntax tree**, or **AST**, which assigns the tokens to nodes of a tree such that the branches of a node are the arguments of an operation. For example, from the tokens `["(", "-", "42", "+", "99", ")", "*", "4", "!"]`, the AST would be:
 
-```
-                 *
-                / \
-               /   \
-              +     !
-             / \    |
-            |   99  4
-            -
-            |
-            42                
+```mermaid
+graph TD
+    Mul["*"]
+    Add["+"]
+    Fact["!"]
+    Sub["-"]
+    FortyTwo["42"]
+    NinetyNine["99"]
+    Four["4"]
+
+    Mul --> Add
+    Mul --> Fact
+    Add --> Sub
+    Add --> NinetyNine
+    Sub --> FortyTwo
+    Fact --> Four       
 ```
 
  Note that the parentheses have disappeared, because the structure of the AST itself represents the correct grouping of operations.
