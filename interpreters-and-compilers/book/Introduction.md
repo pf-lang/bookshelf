@@ -1,6 +1,6 @@
 ## The purpose of this book
 
-This book demonstrates some key ideas in the interpretation and compilation of programming languages.
+This book demonstrates some key ideas in the theory, interpretation, and compilation of programming languages.
 
 The various algorithms will be implemented in the Pipefish programming language, for reasons we will discuss [on the next page](Pipefish.md), and you will be able to run and/or modify the code in your browser.
 

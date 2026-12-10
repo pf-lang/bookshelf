@@ -12,15 +12,15 @@ graph TD
     Add["+"]
     Fact["!"]
     Sub["-"]
-    FortyTwo["42"]
-    NinetyNine["99"]
+    FT["42"]
+    NN["99"]
     Four["4"]
 
     Mul --> Add
     Mul --> Fact
     Add --> Sub
-    Add --> NinetyNine
-    Sub --> FortyTwo
+    Add --> NN
+    Sub --> FT
     Fact --> Four       
 ```
 

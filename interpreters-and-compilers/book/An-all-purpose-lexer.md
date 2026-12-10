@@ -17,7 +17,7 @@ For now, note that the single-character type in Pipefish is called `rune`, as in
     lexer.pf
 ```
 
-There are three particularly Pipefish-y things about this, in that pretty much all Pipefish code exhibits these features.
+If this is your first look a real Pipefish program, you should note that there are three particularly Pipefish-y things about this, in that pretty much all Pipefish code exhibits these features, and once you're used to them, you're used to Pipefish.
 
 - The `given` blocks. In Pipefish, the local variables of a function are declared in the `given` blocks, rather than assigned in the function, and are immutable for the lifetime of the function. 
 - The implicit if-then. Because there is no imperative assignment to be performed, the body of a Pipefish function is just a single expression to be evaluated, and so in functions such as `lexHead`, functions can very concisely be defined by cases.
