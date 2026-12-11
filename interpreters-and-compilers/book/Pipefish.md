@@ -3,7 +3,7 @@
 In this book we will be implementing the various algorithms in the Pipefish programming language. Here is a sample of it: you should find it readable, and if you try it out in the TUI you will find that it responds as you would expect to inputs such as `greet "world"` and `5!`.
 
 ```pf-ide
-./examples
+./examples/
     first.pf
 ```
 
