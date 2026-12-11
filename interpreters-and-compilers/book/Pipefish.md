@@ -3,7 +3,7 @@
 In this book we will be implementing the various algorithms in the Pipefish programming language. Here is a sample of it: you should find it readable, and if you try it out in the TUI you will find that it responds as you would expect to inputs such as `greet "world"` and `5!`.
 
 ```pf-ide
-./examples
+./examples/
     first.pf
 ```
 
@@ -19,7 +19,7 @@ Pipefish brings various benefits to a project such as this:
 Here's an example, a little parity function that we've annotated with logging statements:
 
 ```pf-ide
-./examples
+./examples/
     parity.pf
 ```
 
@@ -28,7 +28,7 @@ If you try it out, you will see that the expressions in bars, such as `|i|` are 
 Very often, however, it's obvious what we want to log and the compiler will figure it out for us, and so as in the following example we can just write `\\\\` in the margin of our code and it will log the things we want to know.
 
 ```pf-ide
-./examples
+./examples/
     parityB.pf
 ```
 
