@@ -7,7 +7,7 @@ This is a very concise (but very silly) way of defining what is at least superfi
     examples.rofl
 ```
 
-This is achieved by regexes, low cunning, and some really terrible ideas.
+This is achieved by regexes, low cunning, and some really terrible ideas. Here are the ideas 
 
 ## ROFL language specification
 
@@ -35,3 +35,5 @@ A ROFL script is executed as follows.
 * Otherwise, it is a rule, and we add it to the list of rules.
 
 That's it.
+
+In the next page we will look at the implementation and the libraries that make it all work.
