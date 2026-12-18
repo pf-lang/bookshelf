@@ -13,17 +13,17 @@ This is achieved by regexes, low cunning, and some really terrible ideas. Here a
 
 A ROFL script consists of `import` statements and expressions.
 
-An *import statement* is of the form `import <filename>` and behaves as though the imported file had been pasted into the importing file at that point.
+An **import statement** is of the form `import <filename>` and behaves as though the imported file had been pasted into the importing file at that point.
 
-An *expression* is any other newline-terminated string. (As sugar, strings may be carried on over several lines by beginning the second and subsequent strings with whitespace.)
+An **expression** is any other newline-terminated string. (As sugar, strings may be carried on over several lines by beginning the second and subsequent strings with whitespace.)
 
-An **arrow** is the substring ` -> `. An expression with at least one arrow is called a *rule*, otherwise it is a *value*.
+An **arrow** is the substring ` -> `. An expression with at least one arrow is called a **rule**, otherwise it is a **value**.
 
-For a rule with *n* arrows, its **main arrow** is the ⌈n/2⌉ᵗʰ. This divides a rule into a left-hand and right-hand side: `lhs -> rhs`.
+For a rule with *n* arrows, its **main arrow** is the ⌈*n*/2⌉ᵗʰ. This divides a rule into a left-hand and right-hand side: `lhs -> rhs`.
 
 A rule can be applied to an expression by treating the lhs as a regex, the rhs as the replacement string, and using this to perform a "replace all" on the expression.
 
-We can use a list of rules to *evaluate* an expression by going through the list of rules in order, applying each of them to the expression, and then doing that over and over until we reach a fixed expression.
+We can use a list of rules to evaluate an expression by going through the list of rules in order, applying each of them to the expression, and then doing that over and over until we reach a fixed expression.
 
 A ROFL script is executed as follows.
 
